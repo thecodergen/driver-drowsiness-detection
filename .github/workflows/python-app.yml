@@ -1,0 +1,37 @@
+name: Python application CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Validate models presence
+        run: |
+          if not exist models\eye_model.h5 exit 1
+          if not exist models\yawn_model.h5 exit 1
+      - name: Run basic smoke test
+        run: |
+          python - <<'PY'
+          import sys
+          import os
+          from pathlib import Path
+          paths = [Path('main.py'), Path('requirements.txt'), Path('models')]
+          for p in paths:
+              assert p.exists(), f'{p} missing'
+          print('Smoke test OK')
+          PY

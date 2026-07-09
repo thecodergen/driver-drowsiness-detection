@@ -1,0 +1,158 @@
+﻿Name                               Id                                     Version           Match
+---------------------------------------------------------------------------------------------------------------------------
+Anaconda3                          Anaconda.Anaconda3                     2025.12-2         Command: python
+Miniconda3                         Anaconda.Miniconda3                    py313_26.3.2-2    Command: python
+Mambaforge                         CondaForge.Mambaforge                  24.11.0-1         Command: python
+Mambaforge-pypy3                   CondaForge.Mambaforge.PyPy3            24.11.0-1         Command: python
+Miniforge3                         CondaForge.Miniforge3                  26.3.2-3          Command: python
+Miniforge-pypy3                    CondaForge.Miniforge3.PyPy3            24.11.0-1         Command: python
+Python Launcher                    Python.Launcher                        3.13.5            Command: python
+Python 2                           Python.Python.2                        2.7.18150         Command: python
+Python 3.0                         Python.Python.3.0                      3.0.1             Command: python
+Python 3.1                         Python.Python.3.1                      3.1.4             Command: python
+Python 3.10                        Python.Python.3.10                     3.10.11           Command: python
+Python 3.11                        Python.Python.3.11                     3.11.9            Command: python
+Python 3.12                        Python.Python.3.12                     3.12.10           Command: python
+Python 3.13                        Python.Python.3.13                     3.13.14           Command: python
+Python 3.14                        Python.Python.3.14                     3.14.6            Command: python
+Python 3.2                         Python.Python.3.2                      3.2.5             Command: python
+Python 3.3                         Python.Python.3.3                      3.3.5             Command: python
+Python 3.4                         Python.Python.3.4                      3.4.4             Command: python
+Python 3.5                         Python.Python.3.5                      3.5.4             Command: python
+Python 3.6                         Python.Python.3.6                      3.6.8             Command: python
+Python 3.7                         Python.Python.3.7                      3.7.9             Command: python
+Python 3.8                         Python.Python.3.8                      3.8.10            Command: python
+Python 3.9                         Python.Python.3.9                      3.9.13            Command: python
+Python Install Manager             Python.PythonInstallManager            26.3.240.0        Command: python
+BPMN-RPA Studio                    1IC.BPMN-RPAStudio                     28.0.0            Tag: python
+MessyFileOrganizer                 4ngel2769.MessyOrganizer               1.0.0             Tag: python
+WingetCreate GUI                   7gxycn08.WinGetCreateGui               1.1               Tag: python
+Thonny                             AivarAnnamaa.Thonny                    5.0.0             Tag: python
+NPTE                               Anakin-bb8.NPTE                        1.0.6.0           Tag: python
+TikArcade Studio                   AppSolves.TikArcade-Studio             3.0.7             Tag: python
+News CLI                           Atticus64.news                         1.3.0             Tag: python
+Bookworm                           BlindPandasTeam.Bookworm               2026.1            Tag: python
+Braillify                          Braillify.Braillify                    2.0.0             Tag: python
+CP Editor                          CPEditor.CPEditor                      7.0.2             Tag: python
+Trust My Msix!                     Chill-Astro.TMM                        3.14.1.5          Tag: python
+pympress                           Cimbali.pympress                       1.8.6             Tag: python
+Sourcetrail 64-bit                 CoatiSoftware.Sourcetrail              2021.4.19         Tag: python
+海龟编辑器                         Codemao.TurtleEditor.1                 1.8.7             Tag: python
+海龟编辑器 2.0                     Codemao.TurtleEditor.2                 2.7.6             Tag: python
+dda                                Datadog.dda                            0.35.0            Tag: python
+Certbot                            EFF.Certbot                            2.9.0             Tag: python
+EditPlus                           ES-Computing.EditPlus                  6.1.780.0         Tag: python
+SUMO                               EclipseFoundation.SUMO                 1.27.1            Tag: python
+SUMO Extra                         EclipseFoundation.SUMO.Extra           1.27.1            Tag: python
+Premiere Companion                 Ephraem.PremiereCompanion              1.2.0             Tag: python
+Endgame: Singularity               EvilMrHenrySoftware.EndgameSingularity 1.1               Tag: python
+EyesAndEars                        FediMust.EyesAndEars                   2.7               Tag: python
+Got Your Back                      GAM-Team.GotYourBack                   1.90              Tag: python
+gam                                GAM-Team.gam                           7.46.07           Tag: python
+gam.portable                       GAM-Team.gam.Portable                  7.44.03           Tag: python
+Simple Annual Accounting           GaetanSencie.SimpleAnnualAccounting    2.1.0.0           Tag: python
+GhostTune Converter                Ghostshadowplays.GhostTuneConverter    1.0.1             Tag: python
+flatbuffers                        Google.flatbuffers                     25.12.19          Tag: python
+Melodfy                            HemantKArya.Melodfy                    1.0.0.24          Tag: python
+Conan Package Manager              JFrog.Conan                            2.30.0            Tag: python
+DataSpell                          JetBrains.DataSpell                    2026.1.2          Tag: python
+DataSpell (EAP)                    JetBrains.DataSpell.EAP                261.21849.35      Tag: python
+PyCharm                            JetBrains.PyCharm                      2026.1.4          Tag: python
+PyCharm Community Edition          JetBrains.PyCharm.Community            2025.2.6.1        Tag: python
+PyCharm Community Edition (EAP)    JetBrains.PyCharm.Community.EAP        252.23892.194     Tag: python
+PyCharm (EAP)                      JetBrains.PyCharm.EAP                  262.8665.97       Tag: python
+PyCharm Professional Edition       JetBrains.PyCharm.Professional         2024.3.5          Tag: python
+PyCharm Professional Edition (EAP) JetBrains.PyCharm.Professional.EAP     251.23774.354     Tag: python
+Universal Radio Hacker             JohannesPohl.UniversalRadioHacker      2.10.0            Tag: python
+Laragon                            LeNgocKhoa.Laragon                     8.6.1             Tag: python
+Lianja App Builder                 Lianja.LianjaAppBuilder                12.0.3            Tag: python
+Furious                            LorenEteval.Furious                    0.7.0             Tag: python
+MAMP & MAMP PRO                    MAMP.MAMP                              5.0.5             Tag: python
+Micromamba                         Mamba.Micromamba                       2.8.1-0           Tag: python
+PyPad                              MarkWesker.PyPad                       1.0.0.0           Tag: python
+SaveState                          Matteo842.SaveState                    2.7.1             Tag: python
+QSpectrumAnalyzer                  MichalKrenek.QSpectrumAnalyzer         2.2.0             Tag: python
+IronPython 2                       Microsoft.IronPython.2                 2.7.12.1000       Tag: python
+IronPython 3                       Microsoft.IronPython.3                 3.4.2.1000        Tag: python
+Mu Editor                          Mu.Mu                                  1.2.0             Tag: python
+Ultimate Launcher                  MukunthP.R.UltimateLauncher            1.0.0             Tag: python
+Nicotine+                          Nicotine+.Nicotine+                    3.3.10            Tag: python
+Blink Eye                          NomanDhoni.BlinkEye                    2.8.0             Tag: python
+LuminalShine                       NortheBridge.LuminalShine              26.06.0           Tag: python
+Open Shop Channel Downloader       OpenShopChannel.Downloader             1.4.0             Tag: python
+Austin                             P403n1x87.austin                       3.7.0             Tag: python
+Quarto                             Posit.Quarto                           1.9.38            Tag: python
+Pulumi                             Pulumi.Pulumi                          3.250.0           Tag: python
+Hatch                              PyPA.Hatch                             1.17.1            Tag: python
+QTodoTxt                           QTodoTxt.QTodoTxt                      1.7.0             Tag: python
+Rye                                Rye.Rye                                0.44.0            Tag: python
+SABnzbd                            SABnzbdTeam.SABnzbd                    5.0.4             Tag: python
+PictoBlox                          STEMpedia.PictoBlox                    9.0.1             Tag: python
+PyMOL                              Schrodinger.PyMOL                      3.1.8             Tag: python
+Spyder                             Spyder.Spyder                          6.1.4             Tag: python
+ImageMerge                         TamKungZ.ImageMerge                    1.0.2             Tag: python
+pyzo                               ThePyzoteam.pyzo                       4.21.0            Tag: python
+Orange                             UniversityOfLjubljana.Orange           3.40.0            Tag: python
+Unknown-Horizons                   Unknown-HorizonsTeam.Unknown-Horizons  2019.1            Tag: python
+Blender Launcher                   VictorIX.BlenderLauncher               2.7.5             Tag: python
+VisIt                              VisIt.VisIt                            3.4.2             Tag: python
+Wing 101                           Wingware.Wing.101                      11.1.0.0          Tag: python
+Wing Personal                      Wingware.Wing.Personal                 11.1.0.0          Tag: python
+Wing Pro                           Wingware.Wing.Pro                      11.1.0.0          Tag: python
+Ghost Downloader                   XiaoYouChR.GhostDownloader             3.10.4            Tag: python
+Vividly                            Z7LL.Vividly                           1.0               Tag: python
+ZeroNet                            ZeroNet.ZeroNet                        0.7.1             Tag: python
+doccmd                             adamtheturtle.doccmd                   2026.05.25        Tag: python
+literalizer-cli                    adamtheturtle.literalizer-cli          2026.04.30        Tag: python
+Dbmate                             amacneil.dbmate                        2.33.0            Tag: python
+Corkscrew Updater                  androidWG.Corkscrew                    1.1.0             Tag: python
+Ruff                               astral-sh.ruff                         0.15.20           Tag: python
+ty                                 astral-sh.ty                           0.0.56            Tag: python
+uv                                 astral-sh.uv                           0.11.26           Tag: python
+Comprobot                          badluma.Comprobot                      3.0.0             Tag: python
+chaiNNer                           chaiNNer-org.chaiNNer                  0.25.1            Tag: python
+QR Code Generator                  edpaz.QRCodeGenerator                  1.0.0             Tag: python
+Pyrefly                            facebook.pyrefly                       1.1.1             Tag: python
+Gaphor                             gaphor.gaphor                          3.3.2             Tag: python
+git-cola                           git-cola.git-cola                      4.18.2            Tag: python
+Zapret Hub                         goshkow.ZapretHub                      1.4.4.0           Tag: python
+PyAudio                            intxcc.pyaudio                         0.2.11            Tag: python
+RedNotebook                        jendrikseipp.RedNotebook               2.42              Tag: python
+Usage-Monitor-for-Claude           jens-duttke.usage-monitor-for-claude   1.16.0            Tag: python
+Cartridges                         kramo.Cartridges                       2.12.1            Tag: python
+lief-patchelf                      lief-project.lief-patchelf             0.17.6            Tag: python
+vx                                 loonghao.vx                            0.9.26            Tag: python
+magic-wormhole                     magic-wormhole.magic-wormhole          0.24.0            Tag: python
+Qtcord                             mak448a.Qtcord                         0.0.21            Tag: python
+Another Qt installer               miurahr.aqtinstall                     3.3.0             Tag: python
+nteract                            nteract.nteract                        0.28.0            Tag: python
+Black                              psf.black                              25.1.0            Tag: python
+qutebrowser                        qutebrowser.qutebrowser                3.7.0             Tag: python
+Stackless Python                   stackless.stackless                    3.7.9150.0        Tag: python
+CryptivisX                         tromoSM.CryptivisX                     1.1               Tag: python
+HostTalk                           tromoSM.HostTalk                       0.9               Tag: python
+winpython                          winpython.winpython                    7.0.20231126final Tag: python
+winpython-dot                      winpython.winpython-dot                6.4.20230625final Tag: python
+winpython-dot-pypy                 winpython.winpython-dot-pypy           3.8.12.3          Tag: python
+winpython-pypy                     winpython.winpython-pypy               7.0.20231126final Tag: python
+xonsh-winget                       xonsh.xonsh-winget                     0.23.8            Tag: python
+MoonViewer                         zsyg.MoonViewer                        1.2               Tag: python
+TigerJython                        TJGroup.TigerJython                    2.42              Tag: Python
+Python Tk Gui Builder              CarlWenrich.PythonTkGuiBuilder         1.0.0             
+MrPython                           FredericPeschanski.MrPython            5.2.0beta         
+SimpleCalcWithPython               MukunthP.R.SimpleCalcWithPython        1.0.0             
+Python Launcher                    OleksisFraga.PythonLauncher            2.1.0.0           
+ElevenClock                        SomePythonThings.ElevenClock           4.4.1.1           
+SomePythonThings Zip Manager       SomePythonThings.ZipManager            4.3               
+vuforia-cloud-reco                 VWSPython.vuforia-cloud-reco           2026.02.22        
+vumark                             VWSPython.vumark                       2026.02.22        
+vws-cli                            VWSPython.vws-cli                      2026.02.22        
+Python Launcher                    VinaySajip.PythonLauncher              1.0.1.6           
+beqdesigner                        3ll3d00d.beqdesigner                   1.1.10            Tag: python3
+pychess                            pychess.pychess                        1.0.5             Tag: python3
+GS-Calc                            Citadel5-JP.GS-Calc                    24.0.8.0          Tag: Python integration
+ComicCatcher v0.7.2                ComicCatcher.ComicCatcher              0.7.5             Tag: python-pyqt6
+gfgLock                            gfgRoyal.gfgLock                       3.0.0             Tag: python-gui
+instaloader                        instaloader.instaloader                4.15.1            Tag: osint-python
+pixi                               prefix-dev.pixi                        0.72.1            Tag: python-virtual-environment
+qrrun                              sakurai-youhei.qrrun                   0.1.3             Tag: pythonista

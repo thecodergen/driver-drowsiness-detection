@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+.venv_old/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Data and models
+models/*.h5
+trip_history.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+env/
+build/
+dist/
+*.egg-info/

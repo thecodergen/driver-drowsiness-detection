@@ -1,0 +1,12 @@
+opencv-python
+mediapipe
+tensorflow
+numpy
+scipy
+pygame
+imutils
+matplotlib
+pandas
+pillow
+scikit-learn
+pyttsx3
