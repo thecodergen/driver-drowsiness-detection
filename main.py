@@ -1,6 +1,4 @@
 import os
-import cv2
-import numpy as np
 import time
 import threading
 import collections
@@ -9,24 +7,57 @@ import csv
 import subprocess
 import sys
 from datetime import datetime
-import tkinter as tk
-from tkinter import ttk, messagebox
-from PIL import Image, ImageTk
+from http import HTTPStatus
+
+try:
+    import cv2
+except ImportError:  # pragma: no cover - optional dependency for desktop runtime
+    cv2 = None
+
+try:
+    import numpy as np
+except ImportError:  # pragma: no cover - optional dependency for desktop runtime
+    np = None
+
+try:
+    import tkinter as tk
+    from tkinter import ttk, messagebox
+except ImportError:  # pragma: no cover - optional dependency for server/runtime environments
+    tk = None
+    ttk = None
+    messagebox = None
+
+try:
+    from PIL import Image, ImageTk
+except ImportError:  # pragma: no cover - optional dependency for desktop runtime
+    Image = None
+    ImageTk = None
 
 # Import utility modules
-from utils.ear import calculate_ear
-from utils.mar import calculate_mar
-from utils.face_utils import (
-    get_landmark_points,
-    crop_region,
-    estimate_head_pose,
-    project_head_direction,
-    RIGHT_EYE_INDICES,
-    LEFT_EYE_INDICES,
-    INNER_LIP_INDICES
-)
-
-from utils.alarm import AlarmSystem
+try:
+    from utils.ear import calculate_ear
+    from utils.mar import calculate_mar
+    from utils.face_utils import (
+        get_landmark_points,
+        crop_region,
+        estimate_head_pose,
+        project_head_direction,
+        RIGHT_EYE_INDICES,
+        LEFT_EYE_INDICES,
+        INNER_LIP_INDICES
+    )
+    from utils.alarm import AlarmSystem
+except Exception:  # pragma: no cover - allows import for simple Vercel entrypoint checks
+    calculate_ear = None
+    calculate_mar = None
+    get_landmark_points = None
+    crop_region = None
+    estimate_head_pose = None
+    project_head_direction = None
+    RIGHT_EYE_INDICES = ()
+    LEFT_EYE_INDICES = ()
+    INNER_LIP_INDICES = ()
+    AlarmSystem = None
 
 # Attempt imports for deep learning components
 HAS_TENSORFLOW = False
@@ -1422,6 +1453,9 @@ class DrowsinessDetectorApp:
 
 
 def main():
+    if tk is None or ttk is None or messagebox is None:
+        raise RuntimeError("Tkinter is required to run the desktop GUI locally.")
+
     root = tk.Tk()
     
     # Configure custom styling theme
@@ -1441,6 +1475,17 @@ def main():
         
     root.protocol("WM_DELETE_WINDOW", on_closing)
     root.mainloop()
+
+
+def app(environ, start_response):
+    status = f"{HTTPStatus.OK.value} {HTTPStatus.OK.phrase}"
+    body = b"Driver drowsiness detector entrypoint is active. Use the desktop app locally with python main.py."
+    headers = [("Content-Type", "text/plain; charset=utf-8")]
+    start_response(status, headers)
+    return [body]
+
+
+application = app
 
 
 if __name__ == "__main__":
